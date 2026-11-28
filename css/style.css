@@ -310,32 +310,54 @@ main {
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 28px;
-  margin-bottom: 36px;
+  margin-bottom: 28px;
 }
 
 .profile-name {
   font-size: 1.4rem;
   font-weight: 700;
   color: var(--text);
-  margin-bottom: 4px;
-}
-
-.profile-bio {
-  color: var(--accent);
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 }
 
 .profile-desc {
   color: var(--text-muted);
-  margin-bottom: 16px;
+  margin-bottom: 0;
 }
 
-.profile-links a {
+.bounty-title {
+  font-size: 1.05rem;
+  color: var(--text);
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.bounty-table {
+  width: 100%;
+  max-width: 360px;
+  border-collapse: collapse;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bounty-table td {
+  padding: 14px 18px;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+}
+
+.bounty-table td:first-child {
+  color: var(--text);
   font-weight: 500;
+  width: 50%;
 }
 
-.section-title {
-  margin-top: 10px;
+.bounty-table td:last-child {
+  color: var(--accent);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
 }
 
 footer {

@@ -163,7 +163,7 @@ main {
   background: var(--card-bg);
   border: 1px solid var(--border);
   border-radius: 15px;
-  padding: 24px;
+  padding: 36px;
   transition: border-color 0.2s, transform 0.2s;
   display: block;
   color: inherit;

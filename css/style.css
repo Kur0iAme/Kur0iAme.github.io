@@ -36,7 +36,7 @@ a:hover {
 
 .navbar {
   background: var(--bg-secondary);
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid var(--accent);
   position: sticky;
   top: 0;
   z-index: 100;

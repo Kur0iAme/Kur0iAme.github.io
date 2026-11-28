@@ -88,46 +88,8 @@ main {
 }
 
 .hero {
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-
   text-align: center;
   padding: 60px 0px 40px;
-}
-
-.hero::before{
-  content: "";
-  position: absolute;
-
-  top: 0;
-  left: -100%;
-
-  width: 50%;
-  height: 100%;
-
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(255, 255, 255, 0.15),
-    transparent
-  );
-
-  transform: skewX(-20deg);
-  animation: hero-shine 10s infinite;
-  pointer-events: none;
-
-  z-index: 1;
-
-}
-
-@keyframes hero-shine {
-  0%, 75% {
-    left: -100%;
-  }
-  100% {
-    left: 150%;
-  }
 }
 
 .hero h1 {

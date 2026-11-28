@@ -148,7 +148,8 @@ main {
 
 .projects h2,
 .about h2,
-.page-header h1 {
+.page-header h1,
+.section-title {
   font-size: 1.6rem;
   margin-bottom: 20px;
   text-align: center;
@@ -190,19 +191,6 @@ main {
   font-size: 0.95rem;
 }
 
-.about {
-  margin-top: 50px;
-  padding-top: 30px;
-  border-top: 1px solid var(--border);
-  text-align: center;
-}
-
-.about p {
-  color: var(--text-muted);
-  max-width: 560px;
-  margin: 0 auto;
-}
-
 .page-header {
   margin-bottom: 30px;
   text-align: center;
@@ -212,12 +200,142 @@ main {
   text-align: center;
 }
 
+.content-left {
+  text-align: left;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
 .content p {
   color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.content-left p {
+  max-width: none;
+}
+
+.goals-list {
+  color: var(--text-muted);
+  margin: 16px 0 20px 20px;
+  padding-left: 8px;
+}
+
+.goals-list li {
   margin-bottom: 12px;
-  max-width: 600px;
-  margin-left: auto;
-  margin-right: auto;
+}
+
+.goals-list strong {
+  color: var(--text);
+}
+
+.meta-block {
+  margin-top: 28px;
+  padding: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.meta-block p {
+  margin-bottom: 8px;
+  color: var(--text-muted);
+}
+
+.meta-block p:last-child {
+  margin-bottom: 0;
+}
+
+.meta-block strong {
+  color: var(--text);
+}
+
+.deleted {
+  color: #f85149;
+  font-style: italic;
+}
+
+.glitch {
+  position: relative;
+  display: inline-block;
+  color: var(--accent);
+  font-weight: 600;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  letter-spacing: 1px;
+}
+
+.glitch::before,
+.glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.glitch::before {
+  color: #ff00c8;
+  z-index: -1;
+  animation: glitch-1 2.2s infinite linear alternate-reverse;
+}
+
+.glitch::after {
+  color: #00e5ff;
+  z-index: -2;
+  animation: glitch-2 1.8s infinite linear alternate-reverse;
+}
+
+@keyframes glitch-1 {
+  0%   { clip-path: inset(20% 0 60% 0); transform: translate(-2px, 1px); }
+  20%  { clip-path: inset(50% 0 20% 0); transform: translate(2px, -1px); }
+  40%  { clip-path: inset(10% 0 70% 0); transform: translate(-1px, 2px); }
+  60%  { clip-path: inset(70% 0 5% 0);  transform: translate(1px, -2px); }
+  80%  { clip-path: inset(30% 0 40% 0); transform: translate(-2px, 0); }
+  100% { clip-path: inset(5% 0 55% 0);  transform: translate(2px, 1px); }
+}
+
+@keyframes glitch-2 {
+  0%   { clip-path: inset(65% 0 10% 0); transform: translate(2px, -1px); }
+  20%  { clip-path: inset(15% 0 55% 0); transform: translate(-2px, 1px); }
+  40%  { clip-path: inset(45% 0 30% 0); transform: translate(1px, 2px); }
+  60%  { clip-path: inset(5% 0 70% 0);  transform: translate(-1px, -1px); }
+  80%  { clip-path: inset(55% 0 15% 0); transform: translate(2px, 0); }
+  100% { clip-path: inset(25% 0 45% 0); transform: translate(-2px, 1px); }
+}
+
+.profile-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px;
+  margin-bottom: 36px;
+}
+
+.profile-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.profile-bio {
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.profile-desc {
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.profile-links a {
+  font-weight: 500;
+}
+
+.section-title {
+  margin-top: 10px;
 }
 
 footer {

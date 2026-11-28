@@ -1,18 +1,55 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
-  <meta name="google-site-verification" content="XosUnyTcGjMM8mMIpdGQPeoOfGpiHVoYAxQuYOLjDIE" />
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="XosUnyTcGjMM8mMIpdGQPeoOfGpiHVoYAxQuYOLjDIE">
   <meta name="description" content="Официальная страница Kur0iAme. Специалист по облачной безопасности, исследователь уязвимостей, участник Bug Bounty программ.">
-  <title>Kur0iAme - Cloud Security Engineer & Bug Hunter</title>
+  <title>Kur0iAme — Cloud Security Engineer & Bug Hunter</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>Kur0iAme</h1>
-  <p>Hola! That's my personal page, where everyoune can check information about me, and also my projects or writeups</p>
-  <h2>My Projects:</h2>
-  <ul>
-    <li>Ghost OS - arch based system with minimal toolset for BugHunting</li>
-    <li>Bugbounty - writeups and more</li>
-  </ul>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Kur0iAme</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="ghost-os.html">Ghost OS</a></li>
+        <li><a href="writeups.html">Writeups</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <h1>Kur0iAme</h1>
+      <p class="subtitle">Cloud Security Engineer & Bug Hunter</p>
+      <p class="hero-text">Hola! That's my personal page, where everyone can check information about me, and also my projects or writeups.</p>
+    </section>
+
+    <section class="projects" id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <a href="ghost-os.html" class="card">
+          <h3>Ghost OS</h3>
+          <p>Arch-based system with minimal toolset for Bug Hunting</p>
+        </a>
+        <a href="writeups.html" class="card">
+          <h3>Writeups</h3>
+          <p>Bug Bounty writeups and security research</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>About</h2>
+      <p>Специалист по облачной безопасности, исследователь уязвимостей, участник Bug Bounty программ.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Kur0iAme</p>
+  </footer>
 </body>
 </html>

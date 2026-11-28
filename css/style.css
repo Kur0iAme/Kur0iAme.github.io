@@ -162,7 +162,7 @@ main {
 .card {
   background: var(--card-bg);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 15px;
   padding: 24px;
   transition: border-color 0.2s, transform 0.2s;
   display: block;

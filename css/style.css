@@ -193,3 +193,53 @@ footer {
     height: 52px;
   }
 }
+
+/* Общие настройки текстового блика */
+.hero h1,
+.hero .subtitle,
+.hero .hero-text {
+    background-image: linear-gradient(
+        110deg,
+        currentColor 40%,
+        white 50%,
+        currentColor 60%
+    );
+
+    background-size: 250% 100%;
+    background-position: 100% 0;
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: text-shine 10s ease-in-out infinite;
+}
+
+/* Размер области заголовка */
+.hero h1 {
+    width: fit-content;
+    margin: 0 auto 8px;
+}
+
+/* Подзаголовок */
+.hero .subtitle {
+    width: fit-content;
+    margin: 0 auto 16px;
+}
+
+/* Основной текст */
+.hero .hero-text {
+    max-width: 560px;
+    margin: 0 auto;
+}
+
+/* Анимация */
+@keyframes text-shine {
+    0%, 75% {
+        background-position: 100% 0;
+    }
+
+    100% {
+        background-position: -150% 0;
+    }
+}
